@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 ShEgOn -->
+<modDesc descVersion="77"><author>ShEgOn</author><version>1.0.0.0</version>
+<title><en>Contract Bonus</en></title>
+<description><en>Contract rewards x1 x4 x5 x10. Press Alt+I in game to change. Default x5. Copyright (C) 2026 ShEgOn</en></description>
+<iconFilename>icon.dds</iconFilename><multiplayer supported="false"/>
+<extraSourceFiles><sourceFile filename="ContractBonus.lua"/></extraSourceFiles>
+<actions><action name="CONTRACT_BONUS"/></actions>
+<inputBinding><actionBinding action="CONTRACT_BONUS"><binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_i"/></actionBinding></inputBinding>
+<l10n><text name="input_CONTRACT_BONUS"><en>Contract Bonus: change multiplier</en><ro>Contract Bonus: schimba multiplicatorul</ro></text></l10n>
+</modDesc>
